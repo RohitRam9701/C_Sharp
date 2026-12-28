@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "c:\\Users\\Ram_Ji\\OneDrive\\Desktop\\C#\\CSharp_Programs\\01_Basics\\01_Intro\\Intro.csproj",
+        "/property:GenerateFullPaths=true",
+        "/consoleloggerparameters:NoSummary"
+      ],
+      "problemMatcher": "$msCompile",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "run",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "run",
+        "--project",
+        "c:\\Users\\Ram_Ji\\OneDrive\\Desktop\\C#\\CSharp_Programs\\01_Basics\\01_Intro\\Intro.csproj"
+      ],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "clean",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "clean",
+        "c:\\Users\\Ram_Ji\\OneDrive\\Desktop\\C#\\CSharp_Programs\\01_Basics\\01_Intro\\Intro.csproj"
+      ],
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

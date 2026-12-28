@@ -1,0 +1,83 @@
+{
+  // Hide build output folders from explorer and search
+  "files.exclude": {
+    "**/bin": true,
+    "**/obj": true,
+    "**/.vs": true
+  },
+  "search.exclude": {
+    "**/bin": true,
+    "**/obj": true
+  },
+  // Editor
+  "editor.formatOnSave": true,
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+  "editor.rulers": [
+    120
+  ],
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": "active",
+  // Files
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.autoSave": "off",
+  "files.encoding": "utf8",
+  // C# LSP (muhammad-sammy.csharp — Roslyn LSP + NetCoreDbg, no OmniSharp)
+  "dotnet.defaultSolution": "disable",
+  "csharp.inlayHints.enableInlayHintsForParameters": true,
+  "csharp.inlayHints.enableInlayHintsForLiteralParameters": true,
+  "csharp.inlayHints.enableInlayHintsForObjectCreationParameters": true,
+  "csharp.inlayHints.enableInlayHintsForOtherParameters": true,
+  "csharp.inlayHints.enableInlayHintsForTypes": true,
+  // Debug
+  "debug.internalConsoleOptions": "neverOpen",
+  // Spell checker — ignore technical words specific to this workspace
+  "cSpell.words": [
+    "formulahendry",
+    "dotnetdev",
+    "vscodeintellicode",
+    "LINQ",
+    "mgmt",
+    "newcs",
+    "Kiro",
+    "coreclr",
+    "csdevkit",
+    "dotnettools",
+    "errorlens",
+    "usernamehw",
+    "tintoy",
+    "msbuild",
+    "NetCoreDbg",
+    "netcoredbg",
+    "muhammad",
+    "sammy",
+    "jakubkozera",
+    "gruntfuggly",
+    "streetsidesoftware",
+    "editorconfig",
+    "openvsx",
+    "omnisharp",
+    "OmniSharp",
+    "nullable",
+    "csproj",
+    "vsix",
+    "vscodium",
+    "EFCore",
+    "WebAPI",
+    "AsyncAwait",
+    "FileIO",
+    "NuGet",
+    "nuget",
+    "xUnit",
+    "NUnit",
+    "RabbitMQ",
+    "Kubernetes",
+    "msCompile",
+    "coreclr",
+    "preLaunchTask",
+    "stopAtEntry",
+    "internalConsoleOptions"
+  ],
+  "csharp-dev-tools.build.configuration": "Debug"
+}

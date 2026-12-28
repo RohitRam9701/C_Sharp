@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run HelloWorld",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "c:\\Users\\Ram_Ji\\OneDrive\\Desktop\\C#\\CSharp_Programs\\01_Basics\\02_HelloWorld\\bin\\Debug\\net10.0\\HelloWorld.dll",
+      "args": [],
+      "cwd": "c:\\Users\\Ram_Ji\\OneDrive\\Desktop\\C#\\CSharp_Programs\\01_Basics\\02_HelloWorld",
+      "console": "externalTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "Debug HelloWorld",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "c:\\Users\\Ram_Ji\\OneDrive\\Desktop\\C#\\CSharp_Programs\\01_Basics\\02_HelloWorld\\bin\\Debug\\net10.0\\HelloWorld.dll",
+      "args": [],
+      "cwd": "c:\\Users\\Ram_Ji\\OneDrive\\Desktop\\C#\\CSharp_Programs\\01_Basics\\02_HelloWorld",
+      "console": "integratedTerminal",
+      "stopAtEntry": true
+    }
+  ]
+}

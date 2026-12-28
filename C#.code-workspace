@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"csharp-dev-tools.roslyn.projectOrSolutionFiles": [
+			"c:\\Users\\Ram_Ji\\OneDrive\\Desktop\\C#\\C#.virtual.sln"
+		]
+	}
+}

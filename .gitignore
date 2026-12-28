@@ -1,0 +1,37 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio / VS Code artifacts
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vscode/launch.json
+
+# NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+packages/
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+bin/
+obj/
+.vs/
+
+*.epub
+.vscode/current.*

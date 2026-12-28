@@ -1,0 +1,47 @@
+{
+    // ─── KEEP / INSTALL ─────────────────────────────────────────────────────────
+    "recommendations": [
+        // C# IntelliSense, Roslyn LSP, debugging via NetCoreDbg (MIT-licensed)
+        // Free/libre fork — only version available on Open VSX (what Kiro uses)
+        "muhammad-sammy.csharp",
+        // Inline compiler errors/warnings shown next to the offending line
+        "usernamehw.errorlens",
+        // .csproj IntelliSense: <PackageReference> autocomplete + NuGet versions
+        "tintoy.msbuild-project-tools",
+        // EditorConfig (.editorconfig) file support
+        "EditorConfig.EditorConfig",
+        // Solution Explorer, file templates (Add C# Class/Interface/Enum),
+        // NuGet UI, Code Lens, test runner — community replacement for csdevkit
+        "jakubkozera.csharp-dev-tools",
+        // SQL/PostgreSQL query runner and DB explorer — useful from Phase 2 onward
+        "jakubkozera.ms-sql-manager",
+        // Required runtime dependency of tintoy.msbuild-project-tools
+        "ms-dotnettools.vscode-dotnet-runtime",
+        // Highlight and navigate TODO / FIXME / HACK / NOTE comments
+        "gruntfuggly.todo-tree",
+        // Spell checker — catches typos in comments, strings, identifiers
+        "streetsidesoftware.code-spell-checker"
+    ],
+    // ─── DISABLE ────────────────────────────────────────────────────────────────
+    // These are installed but should be disabled for C# work in this workspace.
+    // Disable via: Extensions panel → right-click → "Disable (Workspace)"
+    //
+    // formulahendry.code-runner
+    //   Runs .cs files directly without a project — bypasses dotnet build/debug.
+    //   Produces misleading output and skips proper error reporting. Disable it;
+    //   use Ctrl+Shift+B (build) and F5 (debug) instead.
+    // ─── UNINSTALL ──────────────────────────────────────────────────────────────
+    "unwantedRecommendations": [
+        // Duplicate C# extension — conflicts with muhammad-sammy.csharp.
+        // dotnetdev-kr-custom.csharp is a third-party repackage; uninstall it.
+        "dotnetdev-kr-custom.csharp",
+        // Microsoft Marketplace only — not available on Open VSX / Kiro.
+        // muhammad-sammy.csharp is the correct replacement.
+        "ms-dotnettools.csharp",
+        // Microsoft Marketplace only + requires a Visual Studio subscription.
+        // jakubkozera.csharp-dev-tools covers the same features without restrictions.
+        "ms-dotnettools.csdevkit",
+        // Depends entirely on csdevkit — useless without it.
+        "ms-dotnettools.vscodeintellicode-csharp"
+    ]
+}
